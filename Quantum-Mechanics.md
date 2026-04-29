@@ -5,4 +5,4 @@
 # Series 1
 ## Module 1
 ### Lecture 1
-[text](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L01_extended.pptx)
+[Hilbert Space of Quantum States](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L01_extended.pptx)
