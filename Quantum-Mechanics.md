@@ -6,6 +6,17 @@
 ## Module 1 - Operators
 ### Lecture 1
 [Hilbert Space of Quantum States](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L01_extended.pptx)
+
+Artifacts
+
+[L01_CPJ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_CPJ.pdf)
+[L01_CPS.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_CPS.pdf)
+[L01_CQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_CQ.pdf)
+[L01_ORQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_ORQ.pdf)
+[L01_SPJ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_SPJ.pdf)
+[L01_SPS.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_SPS.pdf)
+[L01_WRQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_WRQ.pdf)
+[L01_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L02_lecture_sheet.pdf)
 ## Module 2 - BraKet
 ### Lecture 1
 [L01](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/BraKet/build/L01/L01_merged.pptx)
