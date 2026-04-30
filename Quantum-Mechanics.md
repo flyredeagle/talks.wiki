@@ -19,7 +19,7 @@ Artifacts
 [L01_WRQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_WRQ.pdf)
 [L01_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_lecture_sheet.pdf)
 ### Lecture 2
-[L02](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L02.pptx)
+[L02	Unitary Operators and Symmetry Transformations](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L02.pptx)
 
 Artifacts
 
@@ -33,7 +33,7 @@ Artifacts
 [L02_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L02_lecture_sheet.pdf)
 
 ### Lecture 3
-[L03](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L03.pptx)
+[L03 - Observables, Hermitian Operators & the Spectral Theorem](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L03.pptx)
 
 Artifacts
 
@@ -46,7 +46,7 @@ Artifacts
 [L03_WRQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L03_WRQ.pdf)
 [L03_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L03_lecture_sheet.pdf)
 ### Lecture 4
-[L04](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L04.pptx)
+[L04 - Operator Algebra and the Exponential Map](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L04.pptx)
 
 Artifacts
 
@@ -60,7 +60,7 @@ Artifacts
 [L04_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L04_lecture_sheet.pdf)
 
 ### Lecture 5
-[L025](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L05.pptx)
+[L05 - Types of Symmetry Operators and Wigner's Theorem](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L05.pptx)
 
 Artifacts
 
