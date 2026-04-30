@@ -19,7 +19,7 @@ Artifacts
 [L01_WRQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_WRQ.pdf)
 [L01_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_lecture_sheet.pdf)
 ### Lecture 2
-[L02	Unitary Operators and Symmetry Transformations](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L02.pptx)
+[L02 - Unitary Operators and Symmetry Transformations](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L02.pptx)
 
 Artifacts
 
