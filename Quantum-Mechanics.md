@@ -17,6 +17,14 @@ Artifacts
 [L01_SPS.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_SPS.pdf)
 [L01_WRQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_WRQ.pdf)
 [L01_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L02_lecture_sheet.pdf)
+### Lecture 2
+
+### Lecture 3
+
+### Lecture 4
+
+### Lecture 5
+
 ## Module 2 - BraKet
 ### Lecture 1
 [L01](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/BraKet/build/L01/L01_merged.pptx)
