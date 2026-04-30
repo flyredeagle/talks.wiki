@@ -1,5 +1,7 @@
+[Course wiki](https://featurefreaks6.wordpress.com/2026/04/29/quantum-mechanics-talks/)
 # Common material
 [pedagogical support material](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/pedagogy/pedagogical_support.pdf)
+
 
 [syllabus](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/syllabus/quantum_mechanics_syllabus.pdf)
 # Series 1
