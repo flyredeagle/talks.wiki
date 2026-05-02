@@ -22,6 +22,26 @@ Artifacts
 [L01_SPS.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_SPS.pdf)
 [L01_WRQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_WRQ.pdf)
 [L01_lecture_sheet.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_lecture_sheet.pdf)
+
+Artifacts - expanded set (to be merged)
+
+[L01_BIB.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_BIB.pdf)
+[L01_CCQG.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_CCQG.pdf)
+[L01_CCQU.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_CCQU.pdf)
+[L01_CPJG.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_CPJG.pdf)
+[L01_CPJU.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_CPJU.pdf)
+[L01_CPSG.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_CPSG.pdf)
+[L01_CPSU.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_CPSU.pdf)
+[L01_ORQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_ORQ.pdf)
+[L01_SCQG.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_SCQG.pdf)
+[L01_SCQU.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_SCQU.pdf)
+[L01_SPJG.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_SPJG.pdf)
+[L01_SPJU.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_SPJU.pdf)
+[L01_SPSG.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_SPSG.pdf)
+[L01_SPSU.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_SPSU.pdf)
+[L01_WRQ.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_WRQ.pdf)
+[L01_v3_OVERVIEW.pdf](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/pdf_sheets/L01_v3/L01_v3_OVERVIEW.pdf)
+
 ### Lecture 2
 [L02 - Unitary Operators and Symmetry Transformations](https://github.com/flyredeagle/talks/blob/main/QuantumMechanics/Operators/generated/ModuleI1_L02.pptx)
 
